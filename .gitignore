@@ -1,0 +1,14 @@
+# local reader state
+reader_log.jsonl
+reader.lock
+fanfic/
+
+# secrets
+master_key.txt
+shard_*.json
+*.token
+*.key
+
+# python
+__pycache__/
+*.pyc
