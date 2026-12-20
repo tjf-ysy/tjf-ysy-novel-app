@@ -1,0 +1,15 @@
+{
+  "total_articles": 307,
+  "total_chars": 1416600,
+  "avg_chars": 4614,
+  "longest": {
+    "id": "A215",
+    "title": "第二百一十五篇 蛤蟆开会",
+    "chars": 15829
+  },
+  "shortest": {
+    "id": "A131",
+    "title": "第一百三十一篇 阿萨拉",
+    "chars": 620
+  }
+}
